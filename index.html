@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#090d14"><link rel="manifest" href="manifest.json">
+<title>DJ 2DAYS — Four Deck</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand"><span class="logo">2D</span><div><b>DJ 2DAYS</b><small>FOUR DECK MIX STUDIO</small></div></div><div class="top-actions"><span id="audioState">AUDIO ENGINE READY</span><button id="masterMute">MASTER MUTE</button></div></header>
+<main>
+<section class="decks" id="decks"></section>
+<section class="mixer-wrap">
+ <div class="mixer-title"><b>4-CHANNEL MIXER</b><span>MASTER SECTION</span></div>
+ <div class="mixer" id="mixer"></div>
+ <div class="master">
+  <label>MASTER <output id="masterVal">80%</output><input id="master" type="range" min="0" max="100" value="80"></label>
+  <label>CROSSFADER <output id="crossVal">CENTER</output><input id="cross" type="range" min="-100" max="100" value="0"></label>
+  <button id="recordBtn">● RECORD MIX</button>
+ </div>
+</section>
+<section class="library">
+ <div class="library-head"><b>MUSIC LIBRARY</b><label class="load-all">＋ ADD MUSIC<input id="libraryFiles" type="file" accept="audio/*" multiple hidden></label></div>
+ <input id="search" placeholder="Search loaded tracks…" autocomplete="off">
+ <div id="trackList" class="track-list"><p class="empty">Add audio files from your device to get started.</p></div>
+</section>
+</main>
+<footer>DJ 2DAYS MIX STUDIO · Independent DJ software prototype</footer>
+<script src="app.js"></script>
+</body></html>
